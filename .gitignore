@@ -1,0 +1,22 @@
+node_modules/
+*/node_modules/
+dist/
+*/dist/
+dist-electron/
+*/dist-electron/
+bundle/
+*/bundle/
+release/
+vendor/lua-language-server/
+.smoke-userdata/
+*.log
+.env
+*.config.local.json
+
+# Local-only prototype material that is not part of this product.
+build_plan.md
+.mcp.json
+
+# The monorepo owns the only lockfile.
+fivem-studio/package-lock.json
+fivem-mcp-server/package-lock.json
